@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+openion_AI/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+
